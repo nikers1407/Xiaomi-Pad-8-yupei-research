@@ -1,0 +1,8 @@
+ro.product.device=yupei
+ro.product.model=25097RP43G
+ro.soc.manufacturer=QTI
+ro.soc.model=SM8735P
+ro.build.version.release=17
+ro.build.version.sdk=37
+ro.build.version.incremental=OS4.0.2.0.XPZMIXM
+ro.build.version.security_patch=2026-10-01
