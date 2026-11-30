@@ -1,0 +1,3 @@
+Fingerprint: Xiaomi/yupei_global/yupei:17/CP2A.260605.016/OS4.0.2.0.XPZMIXM:user/release-keys
+Base OS: OS4.0.1.0.XPZMIXM
+Security patch: 2026-10-01
