@@ -10,3 +10,7 @@ All six original attachments were hashed locally with sha256sum and git hash-obj
 - partition_info.txt: Git blob `1526523cf32176ff9c8ea7f42f74fbce2fc3f66d`
 
 Run `cd diagnostics/raw && sha256sum -c SHA256SUMS` to independently verify the archive.
+
+## Final double SHA-256 verification
+
+The original attachment SHA-256 values were recalculated locally with sha256sum. Each of the six remote UTF-8 files was fetched separately twice and hashed with a SHA-256 implementation self-tested against the standard abc vector. All 12 comparisons matched the original hashes in raw/SHA256SUMS. This supersedes the earlier limitation concerning independent remote SHA-256 verification. No discrepancies remain in these six files.
