@@ -1,0 +1,5 @@
+SELinux: Enforcing
+ro.boot.flash.locked=1
+ro.boot.vbmeta.avb_version=1.2
+ro.boot.vbmeta.device_state=locked
+ro.boot.verifiedbootstate=green
