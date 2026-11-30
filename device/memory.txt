@@ -1,0 +1,5 @@
+Source: owner ADB /proc/meminfo snapshot
+MemTotal: 7745988 kB
+MemAvailable: 2149416 kB
+SwapTotal: 8388604 kB
+SwapFree: 5602200 kB
