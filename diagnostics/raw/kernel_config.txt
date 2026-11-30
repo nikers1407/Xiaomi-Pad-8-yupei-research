@@ -2997,6 +2997,7 @@ CONFIG_HW_RANDOM_CN10K=y
 # CONFIG_XILLYBUS is not set
 # CONFIG_XILLYUSB is not set
 # end of Character devices
+
 #
 # I2C support
 #
@@ -4996,6 +4997,7 @@ CONFIG_USB_ACM=m
 #
 # NOTE: USB_STORAGE depends on SCSI but BLK_DEV_SD may
 #
+
 #
 # also be needed; see USB_STORAGE Help for more info
 #
